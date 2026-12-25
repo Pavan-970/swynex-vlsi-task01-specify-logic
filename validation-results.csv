@@ -1,0 +1,7 @@
+test_id,description,expected,observed,detail,result,evidence
+V01,Normal case: all conditions met,PASS,PASS,observed=1 expected=1,PASS,test-log.txt
+V02,Missing input_b,REJECT,REJECT,missing input_b,PASS,test-log.txt
+V03,Empty record,REJECT,REJECT,missing reset,PASS,test-log.txt
+V04,Constraint violation: non-binary reset,REJECT,REJECT,reset=2 is not 0 or 1,PASS,test-log.txt
+V05,Constraint violation: output 1 during reset,FAIL,FAIL,observed=0 expected=1,PASS,test-log.txt
+V06,Clock/reset sequence (behavioural model),X 1 1 0 0 1 1,X 1 1 0 0 1 1,value after each step,PASS,test-log.txt

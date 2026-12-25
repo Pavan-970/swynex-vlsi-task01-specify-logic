@@ -1,0 +1,6 @@
+case_id,description,reset,enable,input_a,input_b,expected_output,expected_status
+V01,Normal case: all conditions met,0,1,1,1,1,PASS
+V02,Missing input_b,0,1,1,,0,REJECT
+V03,Empty record,,,,,,REJECT
+V04,Constraint violation: non-binary reset,2,1,1,1,0,REJECT
+V05,Constraint violation: output 1 during reset,1,1,1,1,1,FAIL

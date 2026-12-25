@@ -1,0 +1,30 @@
+PRACTICE VECTORS
+T01 PASS observed=0 expected=0
+T02 PASS observed=0 expected=0
+T03 PASS observed=0 expected=0
+T04 PASS observed=0 expected=0
+T05 PASS observed=0 expected=0
+T06 PASS observed=0 expected=0
+T07 PASS observed=0 expected=0
+T08 PASS observed=1 expected=1
+T09 PASS observed=0 expected=0
+T10 PASS observed=0 expected=0
+T11 PASS observed=0 expected=0
+T12 PASS observed=0 expected=0
+T13 PASS observed=0 expected=0
+T14 PASS observed=0 expected=0
+T15 PASS observed=0 expected=0
+T16 PASS observed=0 expected=0
+16/16 passed; all 16 input combinations present once: True
+
+VALIDATION CASES (synthetic)
+V01 expected=PASS observed=PASS (observed=1 expected=1)
+V02 expected=REJECT observed=REJECT (missing input_b)
+V03 expected=REJECT observed=REJECT (missing reset)
+V04 expected=REJECT observed=REJECT (reset=2 is not 0 or 1)
+V05 expected=FAIL observed=FAIL (observed=0 expected=1)
+
+CLOCK/RESET SEQUENCE
+expected=['X', 1, 1, 0, 0, 1, 1]
+observed=['X', 1, 1, 0, 0, 1, 1]
+PASS
